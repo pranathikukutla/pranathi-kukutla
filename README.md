@@ -29,5 +29,5 @@
 - Strengthening problem-solving skills.
 
 ### 📫 Connect With Me
-- LinkedIn: [Add your LinkedIn URL](https://linkedin.com)
+- LinkedIn: [Add your LinkedIn URL](https://in.linkedin.com/in/pranathi-kukutla)
 - Email: pranathikukutla573@gmail.com
