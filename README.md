@@ -22,6 +22,18 @@
 - Exploring Full Stack Development.
 - Interested in Artificial Intelligence and Software Development.
 - Continuously improving my coding and problem-solving skills.
+## 💻 Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,react,spring,html,css,mongodb,sqlite,git,github,vscode" />
+</p>
+
+## 🌱 Currently Learning
+
+- Java and Data Structures & Algorithms
+- Full Stack Development
+- Problem Solving
+
 
 ### 🛠️ Technical Skills
 - **Languages:** Java, Python
