@@ -1,8 +1,20 @@
- Hi, I'm Pranathi Kukutla 👋
 
-🎓 B.Tech Computer Science Student | 2027 Graduate
+<h1 align="center">Hi, I'm Pranathi Kukutla 👋</h1>
 
-💻 Aspiring Software Developer passionate about building practical applications and solving problems.
+<h3 align="center">B.Tech CSE Student | Aspiring Software Developer | 2027 Graduate</h3>
+
+<p align="center">
+  Passionate about software development, problem-solving,
+  and building practical applications.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Programming-orange?style=flat-square">
+  <img src="https://img.shields.io/badge/Python-Programming-blue?style=flat-square">
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square">
+  <img src="https://img.shields.io/badge/Spring%20Boot-Backend-6DB33F?style=flat-square">
+</p>
+
 
 🚀 About Me
 - Currently pursuing B.Tech in Computer Science and Engineering.
